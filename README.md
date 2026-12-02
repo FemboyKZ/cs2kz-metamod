@@ -9,29 +9,29 @@ Automated translation linter reports for cs2kz-metamod.
 | **Linter Errors** | 0 |
 | **Linter Warnings** | 0 |
 | **Total Languages** | 15 |
-| **Total Phrases** | 1269 |
-| **Phrases Missing Translations** | 1051 |
-| **Total Missing Entries** | 8517 |
+| **Total Phrases** | 1272 |
+| **Phrases Missing Translations** | 1054 |
+| **Total Missing Entries** | 8559 |
 | **Menu Files** | 11 |
 
 ## Language Coverage (Phrases)
 
 ```
-  chi (schinese)       [███████████████░░░░░]  79.9% (1014/1269)
-  de (german)          [████████░░░░░░░░░░░░]  41.1% (521/1269)
-  en (english)         [████████████████████] 100.0% (1269/1269)
-  es (spanish)         [███████░░░░░░░░░░░░░]  38.2% (485/1269)
-  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.5% (235/1269)
-  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.9% (227/1269)
-  ko (koreana)         [██████████░░░░░░░░░░]  51.6% (655/1269)
-  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1269)
-  nl (dutch)           [████████████████████] 100.0% (1269/1269)
-  pl (polish)          [████████░░░░░░░░░░░░]  41.2% (523/1269)
-  ru (russian)         [███████████████░░░░░]  78.5% (996/1269)
-  sv (swedish)         [██████░░░░░░░░░░░░░░]  31.0% (393/1269)
-  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.8% (264/1269)
-  ua (ukrainian)       [████████████████████] 100.0% (1269/1269)
-  zho (tchinese)       [████████████████░░░░]  84.2% (1069/1269)
+  chi (schinese)       [███████████████░░░░░]  79.7% (1014/1272)
+  de (german)          [████████░░░░░░░░░░░░]  41.0% (521/1272)
+  en (english)         [████████████████████] 100.0% (1272/1272)
+  es (spanish)         [███████░░░░░░░░░░░░░]  38.1% (485/1272)
+  fi (finnish)         [███░░░░░░░░░░░░░░░░░]  18.5% (235/1272)
+  it (italian)         [███░░░░░░░░░░░░░░░░░]  17.8% (227/1272)
+  ko (koreana)         [██████████░░░░░░░░░░]  51.5% (655/1272)
+  lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1272)
+  nl (dutch)           [███████████████████░]  99.8% (1269/1272)
+  pl (polish)          [████████░░░░░░░░░░░░]  41.1% (523/1272)
+  ru (russian)         [███████████████░░░░░]  78.3% (996/1272)
+  sv (swedish)         [██████░░░░░░░░░░░░░░]  30.9% (393/1272)
+  tr (turkish)         [████░░░░░░░░░░░░░░░░]  20.8% (264/1272)
+  ua (ukrainian)       [███████████████████░]  99.8% (1269/1272)
+  zho (tchinese)       [████████████████░░░░]  84.0% (1069/1272)
 ```
 
 ## Menu Translation Status
@@ -81,9 +81,9 @@ Automated translation linter reports for cs2kz-metamod.
 
 ## Last Updated
 
-- **Commit:** [`b699820`](https://github.com/FemboyKZ/cs2kz-metamod/commit/b6998206512df498eeb228158af2747f3f8fe299)
-- **Time:** 2026-11-28 16:35:54 UTC
-- **Message:** Document replay retention and the replay store
+- **Commit:** [`98b2560`](https://github.com/FemboyKZ/cs2kz-metamod/commit/98b25602f8a8bdceac59fe4825b49d9da69bfd7c)
+- **Time:** 2026-12-02 17:33:55 UTC
+- **Message:** clang-format
 
 ---
 
