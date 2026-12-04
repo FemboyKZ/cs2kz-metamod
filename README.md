@@ -11,7 +11,7 @@ Automated translation linter reports for cs2kz-metamod.
 | **Total Languages** | 15 |
 | **Total Phrases** | 1272 |
 | **Phrases Missing Translations** | 1054 |
-| **Total Missing Entries** | 8559 |
+| **Total Missing Entries** | 8556 |
 | **Menu Files** | 11 |
 
 ## Language Coverage (Phrases)
@@ -25,7 +25,7 @@ Automated translation linter reports for cs2kz-metamod.
   it (italian)         [███░░░░░░░░░░░░░░░░░]  17.8% (227/1272)
   ko (koreana)         [██████████░░░░░░░░░░]  51.5% (655/1272)
   lv (latvian)         [█████░░░░░░░░░░░░░░░]  25.9% (329/1272)
-  nl (dutch)           [███████████████████░]  99.8% (1269/1272)
+  nl (dutch)           [████████████████████] 100.0% (1272/1272)
   pl (polish)          [████████░░░░░░░░░░░░]  41.1% (523/1272)
   ru (russian)         [███████████████░░░░░]  78.3% (996/1272)
   sv (swedish)         [██████░░░░░░░░░░░░░░]  30.9% (393/1272)
@@ -81,9 +81,9 @@ Automated translation linter reports for cs2kz-metamod.
 
 ## Last Updated
 
-- **Commit:** [`98b2560`](https://github.com/FemboyKZ/cs2kz-metamod/commit/98b25602f8a8bdceac59fe4825b49d9da69bfd7c)
-- **Time:** 2026-12-02 17:33:55 UTC
-- **Message:** clang-format
+- **Commit:** [`7ba9261a`](https://github.com/FemboyKZ/cs2kz-metamod/commit/7ba9261ab07ffbc0b7f406f34a7740ad1ab741f7)
+- **Time:** 2026-12-04 16:40:42 UTC
+- **Message:** Make Global WebSocket timeouts configurable and improve diagnostics (#686)
 
 ---
 
