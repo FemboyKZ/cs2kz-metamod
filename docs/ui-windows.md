@@ -1,8 +1,8 @@
 # UI windows
 
 `KZUIService` (`player->uiService`) keeps each player's stack of open windows. Only the window on top captures
-the cursor and receives clicks. The service also owns the cs2menus busy flag, so a window never touches
-`g_pMenus`, `SetInputCaptureEnabled` or the transmit hooks itself.
+the cursor and receives clicks. The service owns input capture, so a window never touches
+`SetInputCaptureEnabled` or the transmit hooks itself.
 
 ## Writing a window
 

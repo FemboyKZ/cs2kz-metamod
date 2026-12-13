@@ -43,13 +43,11 @@
 
 #include <vendor/MultiAddonManager/public/imultiaddonmanager.h>
 #include <vendor/ixwebsocket/ixwebsocket/IXNetSystem.h>
-#include <vendor/mm-utils/interfaces/cs2menus/ics2menus.h>
 
 #include "tier0/memdbgon.h"
 KZPlugin g_KZPlugin;
 
 IMultiAddonManager *g_pMultiAddonManager;
-ICS2Menus *g_pMenus;
 
 PLUGIN_EXPOSE(KZPlugin, g_KZPlugin);
 
@@ -192,19 +190,16 @@ void KZPlugin::AllPluginsLoaded()
 	g_pKZPlayerManager->ResetPlayers();
 	this->UpdateSelfMD5();
 	g_pMultiAddonManager = (IMultiAddonManager *)g_SMAPI->MetaFactory(MULTIADDONMANAGER_INTERFACE, nullptr, nullptr);
-	g_pMenus = (ICS2Menus *)g_SMAPI->MetaFactory(CS2MENUS_INTERFACE, nullptr, nullptr);
 }
 
 void KZPlugin::OnPluginLoad(PluginId id)
 {
 	g_pMultiAddonManager = (IMultiAddonManager *)g_SMAPI->MetaFactory(MULTIADDONMANAGER_INTERFACE, nullptr, nullptr);
-	g_pMenus = (ICS2Menus *)g_SMAPI->MetaFactory(CS2MENUS_INTERFACE, nullptr, nullptr);
 }
 
 void KZPlugin::OnPluginUnload(PluginId id)
 {
 	g_pMultiAddonManager = (IMultiAddonManager *)g_SMAPI->MetaFactory(MULTIADDONMANAGER_INTERFACE, nullptr, nullptr);
-	g_pMenus = (ICS2Menus *)g_SMAPI->MetaFactory(CS2MENUS_INTERFACE, nullptr, nullptr);
 }
 
 void KZPlugin::OnLevelInit(char const *pMapName, char const *pMapEntities, char const *pOldLevel, char const *pLandmarkName, bool loadGame,

@@ -62,7 +62,7 @@ namespace KZ::ui
 } // namespace KZ::ui
 
 // The player's stack of open windows.
-// It alone decides input capture and the cs2menus busy state.
+// It alone decides input capture.
 class KZUIService : public KZBaseService
 {
 	using KZBaseService::KZBaseService;
@@ -125,7 +125,7 @@ private:
 
 	// Drops windows whose layout entity is gone (that happens on a map change).
 	void PruneStale();
-	// Applies input capture to every layout in touched and on the stack and then updates the cs2menus busy state.
+	// Applies input capture to every layout in touched and on the stack.
 	void ApplyInputState(const std::vector<KZ::ui::Window *> &touched);
 	void DestroyOwnedWindows();
 

@@ -10,8 +10,6 @@ WIP, not ready for release
 
 - Optional: [SQL_MM](https://github.com/zer0k-z/sql_mm/releases) v1.4 or later for local database support
 
-- Optional: [CS2Menus](https://github.com/FemboyKZ/mm-cs2menus) for html menu support
-
 ## Installation
 
 - Download the latest version in the release section and extract them to your server's `csgo/` directory.

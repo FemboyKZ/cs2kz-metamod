@@ -5,9 +5,6 @@
 #include <algorithm>
 #include <iterator>
 
-#include <vendor/mm-utils/interfaces/cs2menus/ics2menus.h>
-extern ICS2Menus *g_pMenus;
-
 #include "tier0/memdbgon.h"
 
 using namespace KZ::ui;
@@ -51,10 +48,6 @@ bool KZUIService::Open(Window *window, OpenMode mode)
 	if (suspended)
 	{
 		suspended->OnSuspend();
-	}
-	if (g_pMenus)
-	{
-		g_pMenus->CancelMenu(this->player->GetPlayerSlot().Get());
 	}
 	this->ApplyInputState(closed);
 	if (this->GetTop() == window)
@@ -157,10 +150,6 @@ void KZUIService::ApplyInputState(const std::vector<Window *> &touched)
 	if (topLayout)
 	{
 		topLayout->SetInputCapture(true);
-	}
-	if (g_pMenus)
-	{
-		g_pMenus->SetExternalBusy(this->player->GetPlayerSlot().Get(), !this->stack.empty());
 	}
 }
 

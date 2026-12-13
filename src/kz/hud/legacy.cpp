@@ -9,9 +9,6 @@
 #include "kz/option/menu/tables.h"
 #include "kz/replays/kz_replaysystem.h"
 
-#include <vendor/mm-utils/interfaces/cs2menus/ics2menus.h>
-extern ICS2Menus *g_pMenus;
-
 #include "tier0/memdbgon.h"
 
 std::string KZHUDService::GetSpeedText(const MHUDPrefs &prefs, const char *language)
@@ -56,11 +53,8 @@ std::string KZHUDService::GetKeyText(const char *language)
 
 void KZHUDService::DrawLegacyPanels(KZPlayer *player, KZPlayer *target)
 {
-	// Yield the center channel while a cs2menus HTML menu is open.
-	bool menuOpen = g_pMenus && g_pMenus->GetActiveMenuType(target->GetPlayerSlot().Get()) == MenuType::Html;
-
 	bool sourceLive = player->IsAlive() && player->GetPlayerPawn();
-	bool showPanel = target->hudService->IsShowingPanel() && !menuOpen && sourceLive;
+	bool showPanel = target->hudService->IsShowingPanel() && sourceLive;
 	bool compact = target->hudService->IsCompactPanel();
 
 	bool layoutLive = target->hudService->IsUsingLayoutStyle();
